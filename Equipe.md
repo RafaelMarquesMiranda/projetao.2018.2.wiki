@@ -15,5 +15,5 @@
 |Membro|Competências|Papel|Disponibilidade|Comunicação|
 |:-----:|:----:|:------:|:-----:|:------:|
 |Cleyton|Java, Python| Desenvolvedor/Testador |10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
-|Felipe|Java, Android, C, MySQL, Python|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
+|Felipe|Java, Android, MySQL, Python, Laravel|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
 |Rafael|Java ,php , POO ,sql , Bootstrap, html, css , javaScript|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
