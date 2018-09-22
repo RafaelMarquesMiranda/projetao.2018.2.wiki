@@ -14,6 +14,6 @@
 
 |Membro|Competências|Papel|Disponibilidade|Comunicação|
 |:-----:|:----:|:------:|:-----:|:------:|
-|Cleyton|Java, Python| Gerente/Desenvolvedor |10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
-|Felipe|Java, Android, C, MySQL, Python|Desenvolvedor| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
-|Rafael|Java, Python, C, Mysql|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
+|Cleyton|Java, Python| Desenvolvedor/testador |10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
+|Felipe|Java, Android, C, MySQL, Python|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
+|Rafael|Java ,php , POO ,sql , Bootstrap, html, css , javaScript|Desenvolvedor/Testador| 10h/semana|Presencial, Grupo Email, Hangout, Whatsaapp|
